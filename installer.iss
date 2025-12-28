@@ -2,7 +2,7 @@
 ; SEE THE DOCUMENTATION FOR DETAILS ON CREATING INNO SETUP SCRIPT FILES!
 
 #define MyAppName "SmartStart Recording"
-#define MyAppVersion "1.0"
+#define MyAppVersion GetDateTimeString('yyyy.mm.dd', '-', ':')
 #define MyAppPublisher "ShivaPlays"
 #define MyAppURL "https://shivaplays.com/"
 
